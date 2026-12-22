@@ -1,0 +1,501 @@
+Tenure_Months,Monthly_Charges,Support_Calls,Contract_Type,Churn
+39,29.4,4,One Year,0
+52,77.83,3,Month-to-Month,0
+29,23.59,9,Month-to-Month,1
+15,66.56,7,Month-to-Month,1
+43,74.26,5,Two Year,0
+8,48.65,5,Month-to-Month,1
+21,79.08,7,Month-to-Month,1
+39,23.05,6,Month-to-Month,1
+58,23.73,9,Month-to-Month,1
+19,102.26,9,Two Year,0
+23,56.02,7,Month-to-Month,1
+11,32.71,1,Month-to-Month,0
+11,72.22,8,One Year,0
+24,97.0,0,One Year,0
+53,41.58,7,Month-to-Month,1
+36,82.29,3,One Year,0
+40,28.53,3,Two Year,0
+24,25.17,4,Month-to-Month,0
+3,73.14,7,One Year,0
+22,74.06,4,One Year,0
+53,83.74,7,Month-to-Month,0
+2,92.61,9,Month-to-Month,1
+24,117.59,0,Month-to-Month,0
+44,71.63,9,Two Year,1
+30,52.3,8,Two Year,0
+38,99.52,5,One Year,0
+2,47.08,2,Month-to-Month,1
+21,63.9,7,One Year,1
+33,27.85,8,One Year,0
+12,22.54,5,Month-to-Month,1
+58,116.26,6,Month-to-Month,0
+22,103.6,0,Two Year,0
+44,89.6,4,Month-to-Month,0
+25,60.9,4,Two Year,0
+49,37.33,9,Month-to-Month,0
+27,35.64,3,Month-to-Month,1
+59,45.02,5,Month-to-Month,1
+42,74.92,6,Month-to-Month,0
+28,91.46,8,Two Year,0
+16,86.02,0,Month-to-Month,0
+15,47.99,5,Two Year,0
+47,115.49,6,One Year,0
+51,93.79,2,Two Year,0
+44,75.44,7,Month-to-Month,1
+55,81.17,4,Two Year,0
+52,61.96,8,One Year,0
+57,44.77,4,Month-to-Month,1
+3,55.6,8,Month-to-Month,1
+37,95.78,9,Two Year,1
+51,21.44,3,Two Year,0
+7,31.61,8,Month-to-Month,1
+21,24.6,4,One Year,0
+9,24.07,9,Two Year,1
+39,105.55,8,Two Year,0
+18,90.37,2,Two Year,0
+4,67.42,3,One Year,0
+25,29.78,8,Month-to-Month,1
+14,69.16,9,Month-to-Month,1
+50,67.35,5,Month-to-Month,1
+58,37.32,1,One Year,0
+9,63.39,6,One Year,0
+26,59.85,1,Month-to-Month,0
+53,81.59,1,Two Year,0
+2,83.51,0,One Year,0
+20,24.53,2,One Year,0
+28,57.46,5,Month-to-Month,0
+47,82.59,7,One Year,0
+7,70.31,8,Month-to-Month,1
+44,105.65,6,Month-to-Month,1
+8,85.87,3,Month-to-Month,1
+47,36.29,5,Month-to-Month,1
+35,27.06,4,Month-to-Month,0
+14,84.24,7,One Year,1
+17,22.65,0,Month-to-Month,1
+36,78.58,0,One Year,0
+50,114.02,5,Month-to-Month,0
+40,77.55,9,Two Year,0
+4,58.82,1,Two Year,0
+2,84.33,4,Month-to-Month,1
+6,65.83,0,Month-to-Month,0
+54,74.56,6,Month-to-Month,1
+42,114.15,0,One Year,0
+4,58.61,3,One Year,0
+54,116.12,8,Month-to-Month,1
+29,110.54,0,One Year,0
+18,39.58,3,Month-to-Month,1
+26,26.94,5,Month-to-Month,1
+44,30.08,5,One Year,0
+34,21.82,7,Month-to-Month,0
+10,29.44,0,One Year,0
+36,88.3,6,Month-to-Month,1
+14,27.12,0,Two Year,0
+31,51.9,6,Month-to-Month,1
+48,104.49,2,Month-to-Month,0
+15,22.33,7,One Year,1
+8,101.45,2,Month-to-Month,0
+14,48.19,0,Two Year,0
+23,31.82,7,One Year,0
+57,89.67,2,One Year,0
+40,82.89,1,One Year,0
+21,107.75,0,Two Year,0
+16,93.51,2,Two Year,0
+45,100.35,1,One Year,0
+18,48.2,1,One Year,0
+47,37.74,5,Month-to-Month,0
+53,95.06,0,Month-to-Month,0
+24,100.68,1,One Year,0
+26,119.05,5,Month-to-Month,1
+25,61.26,2,Month-to-Month,0
+45,57.2,3,Month-to-Month,1
+41,97.64,0,Month-to-Month,0
+29,54.08,7,One Year,0
+15,113.08,6,Two Year,0
+45,105.84,6,Month-to-Month,1
+1,62.9,2,One Year,0
+25,95.09,9,Two Year,1
+7,95.45,9,Month-to-Month,0
+9,30.31,2,Two Year,0
+24,110.26,1,Month-to-Month,0
+1,70.53,0,Month-to-Month,1
+44,102.65,6,Two Year,0
+8,52.0,6,Month-to-Month,1
+24,109.55,1,One Year,1
+11,58.92,6,Two Year,1
+51,21.08,7,Month-to-Month,0
+17,110.54,0,One Year,0
+8,29.13,8,Two Year,0
+35,51.93,6,Month-to-Month,1
+35,115.01,2,Two Year,1
+33,115.06,7,One Year,0
+59,77.34,6,One Year,0
+5,83.18,7,One Year,0
+42,64.84,5,Month-to-Month,0
+39,49.32,8,Two Year,0
+58,52.87,4,Two Year,0
+41,87.25,2,One Year,0
+28,95.24,2,One Year,0
+7,99.16,0,One Year,0
+9,98.96,7,Month-to-Month,1
+8,29.12,1,One Year,0
+12,69.44,2,One Year,1
+34,25.76,7,One Year,0
+33,74.95,7,One Year,1
+48,64.15,3,Month-to-Month,0
+55,108.77,3,Month-to-Month,0
+23,55.09,4,Month-to-Month,0
+24,31.71,5,Month-to-Month,1
+37,34.3,4,One Year,0
+35,96.15,6,One Year,0
+44,81.82,1,One Year,1
+40,30.11,6,Month-to-Month,1
+22,28.41,9,One Year,1
+27,90.1,6,Month-to-Month,1
+35,27.28,0,Month-to-Month,0
+1,102.19,6,One Year,0
+35,90.62,4,Two Year,0
+37,28.13,2,Month-to-Month,1
+47,28.48,2,Month-to-Month,1
+14,118.66,3,Month-to-Month,1
+3,57.43,1,Month-to-Month,1
+1,57.06,1,One Year,0
+5,101.28,0,Month-to-Month,0
+26,114.72,4,One Year,0
+55,118.6,3,Month-to-Month,0
+14,95.34,9,Month-to-Month,1
+39,57.63,1,Month-to-Month,1
+27,28.35,2,Month-to-Month,1
+9,97.71,6,Month-to-Month,1
+15,75.84,6,Month-to-Month,1
+15,62.42,3,Two Year,0
+26,110.64,4,Month-to-Month,0
+42,31.12,4,Two Year,0
+13,69.26,5,Month-to-Month,1
+51,21.14,8,Two Year,0
+32,66.87,1,One Year,0
+39,25.63,4,One Year,0
+49,31.88,2,One Year,0
+52,31.75,3,One Year,1
+32,84.92,9,One Year,0
+4,94.6,5,One Year,0
+30,78.34,7,One Year,0
+37,116.22,0,Month-to-Month,0
+23,57.49,9,Month-to-Month,1
+39,48.57,7,One Year,0
+45,106.86,6,One Year,0
+15,42.36,0,One Year,0
+43,116.32,1,One Year,0
+29,21.22,2,Two Year,0
+36,116.99,0,Month-to-Month,0
+13,24.32,8,Month-to-Month,1
+32,109.11,7,Month-to-Month,1
+7,72.77,1,Month-to-Month,1
+59,119.3,8,Two Year,0
+51,27.38,6,Month-to-Month,1
+22,75.39,8,One Year,0
+28,116.93,5,Month-to-Month,0
+2,72.31,5,One Year,1
+42,82.94,3,One Year,0
+45,89.57,9,Month-to-Month,1
+57,65.45,9,One Year,0
+53,82.76,1,Month-to-Month,0
+6,78.43,6,Month-to-Month,1
+28,110.12,4,Month-to-Month,1
+28,24.54,5,Month-to-Month,1
+44,48.1,1,Month-to-Month,0
+44,115.04,4,One Year,0
+20,109.03,9,One Year,0
+30,65.57,3,One Year,0
+11,82.01,8,Month-to-Month,1
+58,47.74,5,One Year,0
+55,38.81,1,Month-to-Month,0
+28,66.37,0,Month-to-Month,0
+25,55.34,4,Two Year,0
+39,78.37,8,Month-to-Month,1
+33,27.77,5,One Year,0
+1,117.44,9,One Year,0
+57,118.62,6,Month-to-Month,0
+27,89.82,4,Month-to-Month,0
+57,73.61,9,Month-to-Month,1
+52,50.95,5,Two Year,0
+13,101.38,4,Month-to-Month,0
+41,88.47,8,Month-to-Month,0
+3,36.26,5,Month-to-Month,1
+39,111.09,7,One Year,0
+6,102.25,1,Month-to-Month,0
+8,114.98,8,Month-to-Month,1
+27,92.57,4,One Year,0
+9,81.34,6,Two Year,0
+37,61.82,9,Month-to-Month,1
+33,113.27,0,Month-to-Month,0
+51,106.61,9,Month-to-Month,0
+42,24.52,4,One Year,0
+44,22.64,9,Month-to-Month,0
+24,57.65,1,One Year,1
+15,101.06,5,One Year,0
+59,118.73,0,One Year,0
+54,35.04,2,Month-to-Month,0
+32,79.41,4,Two Year,0
+32,58.09,3,One Year,0
+24,116.99,2,One Year,0
+41,104.21,9,Month-to-Month,1
+52,103.83,4,Two Year,0
+49,66.87,7,Month-to-Month,1
+49,61.48,3,Month-to-Month,0
+58,47.34,0,Month-to-Month,0
+52,25.64,6,One Year,0
+12,106.47,7,Month-to-Month,1
+39,101.29,2,Month-to-Month,0
+2,119.97,5,Month-to-Month,1
+3,119.66,1,Month-to-Month,1
+49,75.54,6,One Year,1
+37,96.9,7,One Year,1
+49,114.48,5,Month-to-Month,1
+56,104.96,5,Month-to-Month,1
+17,44.73,4,One Year,0
+59,65.05,7,Month-to-Month,0
+49,32.92,0,Month-to-Month,0
+2,115.41,9,Two Year,0
+2,80.62,3,One Year,1
+28,42.86,3,Month-to-Month,1
+54,87.17,2,One Year,0
+23,81.81,2,Month-to-Month,1
+37,55.82,3,One Year,0
+32,31.36,0,Month-to-Month,0
+33,87.16,1,Month-to-Month,0
+1,72.03,8,Month-to-Month,1
+19,97.23,9,Two Year,1
+2,72.02,1,One Year,0
+53,105.22,4,Month-to-Month,1
+44,75.19,8,Month-to-Month,0
+26,76.09,8,One Year,0
+32,107.67,7,Month-to-Month,0
+6,60.35,0,Month-to-Month,1
+32,33.4,0,Two Year,0
+55,22.88,8,Month-to-Month,1
+4,95.51,7,One Year,1
+55,82.03,9,Two Year,1
+11,90.41,8,Month-to-Month,1
+56,41.3,6,Month-to-Month,1
+59,33.64,2,Month-to-Month,0
+17,21.45,2,Two Year,1
+38,55.06,1,Two Year,0
+24,78.99,4,One Year,0
+5,59.22,2,Month-to-Month,0
+52,63.75,5,One Year,0
+34,110.42,1,Two Year,0
+6,54.83,2,One Year,0
+22,71.4,4,Two Year,0
+11,98.37,0,Two Year,0
+48,59.65,0,One Year,0
+16,82.21,9,One Year,0
+33,106.24,8,Month-to-Month,0
+9,114.95,6,Month-to-Month,0
+59,34.71,0,One Year,0
+6,112.66,7,Month-to-Month,1
+16,69.21,2,Two Year,0
+29,45.82,7,Two Year,0
+3,65.91,4,One Year,1
+20,118.0,0,Month-to-Month,0
+59,69.26,6,Month-to-Month,0
+36,52.88,4,Month-to-Month,0
+19,83.34,5,One Year,0
+26,44.01,5,One Year,0
+3,27.59,7,Two Year,0
+19,32.89,8,Month-to-Month,1
+20,32.8,1,Two Year,0
+32,35.19,8,Two Year,1
+7,33.88,9,Month-to-Month,1
+52,84.09,8,Two Year,0
+41,38.19,9,Month-to-Month,1
+33,54.57,9,Month-to-Month,1
+40,109.68,6,One Year,0
+39,67.4,0,Month-to-Month,0
+18,86.76,6,One Year,0
+40,37.23,9,One Year,1
+1,39.23,4,One Year,0
+11,24.09,5,Month-to-Month,0
+28,36.89,9,One Year,0
+57,47.86,6,One Year,1
+25,37.7,4,One Year,1
+50,28.87,6,Month-to-Month,1
+23,32.06,8,Month-to-Month,1
+31,66.08,2,One Year,0
+30,40.63,7,Month-to-Month,0
+42,56.43,1,One Year,0
+35,70.34,6,One Year,1
+7,89.04,1,One Year,0
+16,23.93,3,One Year,1
+26,99.94,6,Two Year,1
+48,82.79,2,Two Year,0
+57,28.18,1,Two Year,0
+52,107.36,9,Two Year,0
+49,112.09,6,Month-to-Month,0
+2,26.11,0,Month-to-Month,1
+1,47.69,7,One Year,1
+48,100.62,2,Month-to-Month,0
+12,94.83,1,Month-to-Month,1
+5,38.45,2,Month-to-Month,1
+37,40.93,4,One Year,0
+32,57.05,7,One Year,1
+59,68.45,9,One Year,0
+55,81.83,6,One Year,0
+9,56.89,6,Two Year,1
+41,66.25,6,Month-to-Month,1
+35,94.75,7,Two Year,0
+19,23.67,0,Month-to-Month,1
+48,45.24,3,Two Year,0
+16,91.33,5,One Year,0
+3,109.52,8,Month-to-Month,1
+20,71.17,1,Month-to-Month,1
+24,73.21,0,Month-to-Month,0
+54,30.72,9,Month-to-Month,1
+56,64.74,1,Month-to-Month,0
+33,73.26,6,One Year,0
+24,44.25,2,One Year,0
+52,46.92,9,One Year,0
+11,57.73,1,Two Year,0
+49,22.01,6,One Year,1
+8,52.21,1,One Year,0
+36,41.14,2,Month-to-Month,1
+38,52.75,6,One Year,0
+40,31.98,3,Month-to-Month,1
+20,109.05,0,Two Year,0
+35,79.36,4,Two Year,0
+48,87.91,8,One Year,1
+25,98.92,7,Month-to-Month,1
+35,69.84,8,Two Year,0
+25,28.69,9,One Year,1
+29,73.71,8,Month-to-Month,1
+18,78.68,6,Month-to-Month,0
+46,94.54,3,One Year,0
+18,63.17,4,Month-to-Month,0
+2,32.76,0,Two Year,0
+54,48.38,0,Month-to-Month,0
+35,56.31,2,Month-to-Month,0
+16,84.59,7,Two Year,0
+41,77.08,1,Month-to-Month,0
+36,55.61,3,One Year,0
+33,118.65,1,Month-to-Month,1
+4,80.58,4,Month-to-Month,0
+33,43.72,8,One Year,0
+14,30.18,0,One Year,0
+21,35.29,4,One Year,0
+48,44.6,8,One Year,1
+20,36.07,0,One Year,0
+56,38.66,8,Month-to-Month,0
+8,48.51,7,Month-to-Month,1
+7,37.34,3,Two Year,0
+3,109.68,9,One Year,1
+17,28.02,4,One Year,0
+33,72.45,4,Month-to-Month,1
+48,61.04,5,Month-to-Month,1
+12,118.24,6,One Year,0
+59,31.2,7,Two Year,0
+51,59.79,7,One Year,0
+22,116.95,1,Two Year,0
+55,106.55,8,One Year,0
+22,101.71,6,Month-to-Month,1
+46,45.79,3,Month-to-Month,0
+30,37.09,3,Month-to-Month,0
+38,86.86,7,Month-to-Month,1
+38,112.94,3,Two Year,0
+45,75.68,5,Month-to-Month,0
+51,77.16,4,One Year,0
+54,48.0,2,Month-to-Month,1
+8,96.95,9,Month-to-Month,0
+27,38.7,1,Month-to-Month,0
+27,52.37,8,Month-to-Month,0
+34,62.54,9,One Year,0
+21,70.76,8,Month-to-Month,1
+30,44.24,0,One Year,0
+33,31.48,9,Month-to-Month,1
+28,81.06,2,Month-to-Month,1
+47,48.86,7,Month-to-Month,1
+33,78.12,5,One Year,0
+5,35.44,4,One Year,0
+48,68.11,4,Month-to-Month,0
+19,73.26,5,Month-to-Month,1
+4,25.18,6,One Year,1
+35,53.66,0,Month-to-Month,0
+49,33.44,8,Month-to-Month,1
+17,26.34,2,Two Year,0
+44,119.0,3,One Year,0
+28,52.24,9,Month-to-Month,1
+30,100.99,0,Two Year,0
+29,45.46,9,One Year,1
+46,88.15,2,Month-to-Month,1
+53,96.02,1,One Year,0
+6,79.56,1,One Year,0
+35,67.16,0,Month-to-Month,0
+41,61.18,7,Month-to-Month,1
+37,54.89,2,Month-to-Month,0
+24,112.95,2,One Year,0
+29,103.06,5,Month-to-Month,1
+49,116.5,7,Two Year,0
+46,32.43,8,One Year,0
+53,93.09,8,Month-to-Month,0
+31,113.83,3,One Year,0
+35,38.12,4,Month-to-Month,0
+33,26.65,1,One Year,0
+52,94.11,8,One Year,1
+21,77.45,7,Month-to-Month,1
+32,104.18,2,Month-to-Month,0
+23,33.98,8,Month-to-Month,0
+33,99.53,2,Month-to-Month,1
+3,40.16,8,Month-to-Month,1
+18,36.37,1,Month-to-Month,0
+25,36.43,9,Two Year,0
+42,101.46,8,Month-to-Month,1
+31,86.52,7,Month-to-Month,0
+54,72.31,8,One Year,0
+58,55.88,4,Month-to-Month,0
+3,107.72,1,Two Year,0
+40,59.24,7,One Year,1
+46,101.66,5,One Year,0
+24,63.91,7,Month-to-Month,1
+50,57.69,4,Month-to-Month,0
+32,66.27,9,Month-to-Month,0
+47,50.14,1,Two Year,0
+22,94.76,5,Month-to-Month,1
+23,70.27,4,Month-to-Month,0
+2,43.22,4,Two Year,1
+27,109.96,0,Month-to-Month,1
+42,58.39,1,Month-to-Month,0
+2,74.36,7,Month-to-Month,1
+26,110.65,2,Two Year,0
+17,82.42,9,Month-to-Month,0
+40,31.69,2,One Year,0
+33,113.98,7,One Year,0
+9,82.77,7,Month-to-Month,0
+43,53.49,1,One Year,0
+54,33.93,7,Month-to-Month,0
+48,99.4,0,Month-to-Month,0
+39,82.01,5,One Year,0
+29,73.35,7,Two Year,0
+42,109.39,2,One Year,0
+55,98.86,7,One Year,0
+26,35.17,0,Month-to-Month,0
+35,51.17,8,Month-to-Month,0
+50,44.85,8,Month-to-Month,1
+25,94.39,4,Month-to-Month,1
+24,23.35,9,Month-to-Month,1
+13,76.99,3,Month-to-Month,1
+58,96.25,5,Month-to-Month,0
+7,107.68,6,Month-to-Month,1
+57,54.21,4,One Year,0
+36,102.13,9,Two Year,0
+45,31.06,8,Month-to-Month,1
+20,104.65,2,Two Year,0
+1,32.75,6,Two Year,0
+8,59.73,9,Month-to-Month,1
+46,99.73,9,One Year,0
+16,34.99,4,One Year,0
+14,42.93,6,One Year,0
+12,92.23,1,Month-to-Month,1
+51,92.0,3,One Year,1
+23,84.11,1,Month-to-Month,0
+15,89.39,6,One Year,1
+28,74.27,1,One Year,0
+34,45.18,0,One Year,1
